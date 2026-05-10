@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:padding="16dp"
+    android:background="@drawable/background_main" >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Пустое пространство сверху для центрирования -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <!-- Заголовок -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Поэтический вернисаж"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:shadowColor="#000000"
+            android:shadowDx="2"
+            android:shadowDy="2"
+            android:shadowRadius="4"
+            android:gravity="center"
+            android:singleLine="true"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Кнопки тестов -->
+        <Button
+            android:id="@+id/btnTestMatch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Установи соответствие между картиной и стихотворением"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnTestArtist"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Угадай художника по картине"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnTestPoet"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Определи, кому из поэтов принадлежат строки"
+            android:padding="12dp"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Блок с материалами -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Материалы для изучения:"
+            android:textColor="#FFFFFF"
+            android:background="#80000000"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <ImageView
+            android:id="@+id/ivQrCode"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:src="@drawable/qr_code"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvMaterialLink"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/material_link"
+            android:autoLink="web"
+            android:textColor="@android:color/holo_blue_dark"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Пустое пространство снизу для центрирования -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+    </LinearLayout>
+</ScrollView>
