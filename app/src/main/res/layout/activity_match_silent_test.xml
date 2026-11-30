@@ -13,11 +13,11 @@
             android:id="@+id/tvQuestionTitle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="16dp"
             android:text="Раунд 1 из 10"
             android:textSize="18sp"
-            android:textStyle="bold"
-            android:layout_gravity="center"
-            android:layout_marginBottom="16dp" />
+            android:textStyle="bold" />
 
         <!-- Пустое пространство сверху (растягивается) -->
         <View
@@ -28,39 +28,43 @@
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="horizontal"
             android:gravity="center_vertical"
+            android:orientation="horizontal"
             android:weightSum="2">
 
             <androidx.recyclerview.widget.RecyclerView
                 android:id="@+id/rvLeftItems"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:layout_marginEnd="8dp" />
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1" />
 
             <androidx.recyclerview.widget.RecyclerView
                 android:id="@+id/rvRightItems"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:layout_marginStart="8dp" />
+                android:layout_marginStart="8dp"
+                android:layout_weight="1" />
         </LinearLayout>
 
         <!-- Пустое пространство снизу (растягивается) -->
         <View
             android:layout_width="match_parent"
-            android:layout_height="0dp"
+            android:layout_height="21dp"
             android:layout_weight="1" />
 
         <Button
             android:id="@+id/btnNext"
-            android:layout_width="wrap_content"
+            android:layout_width="104dp"
             android:layout_height="wrap_content"
-            android:text="Далее"
             android:layout_gravity="center"
             android:layout_marginTop="16dp"
-            android:enabled="false" />
+            android:enabled="false"
+            android:text="Далее" />
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_weight="0" />
 
     </LinearLayout>
 

@@ -11,7 +11,8 @@
         android:layout_height="wrap_content"
         android:text="Вопрос 1 / 5"
         android:textSize="16sp"
-        android:layout_marginBottom="8dp" />
+        android:layout_marginBottom="8dp"
+        android:textColor="?android:attr/textColorPrimary"  />
 
     <ImageView
         android:id="@+id/ivQuestionImage"
@@ -19,7 +20,8 @@
         android:layout_height="200dp"
         android:scaleType="centerInside"
         android:adjustViewBounds="true"
-        android:visibility="gone" />
+        android:visibility="gone"
+        android:textColor="?android:attr/textColorPrimary"/>
 
     <TextView
         android:id="@+id/tvQuestionText"

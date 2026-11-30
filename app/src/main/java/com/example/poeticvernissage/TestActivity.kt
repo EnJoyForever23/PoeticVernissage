@@ -11,6 +11,7 @@ import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.children
 
+
 class TestActivity : AppCompatActivity() {
 
     private lateinit var tvQuestionNumber: TextView
@@ -82,6 +83,9 @@ class TestActivity : AppCompatActivity() {
         for (option in q.options) {
             val radioButton = RadioButton(this)
             radioButton.text = option
+            // Цвет будет автоматически подстраиваться под тему
+            // Если всё равно плохо видно, разблокируйте следующую строку:
+            // radioButton.setTextColor(ContextCompat.getColor(this, android.R.color.primary_text_dark))
             radioButton.layoutParams = RadioGroup.LayoutParams(
                 RadioGroup.LayoutParams.MATCH_PARENT,
                 RadioGroup.LayoutParams.WRAP_CONTENT

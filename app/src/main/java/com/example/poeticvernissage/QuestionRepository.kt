@@ -72,7 +72,7 @@ object QuestionRepository {
             QuestionMatch(
                 title = "Раунд 8",
                 pairs = listOf(
-                    MatchPair("Август Шлегель «Благовещенье»", R.drawable.blago, 1),
+                    MatchPair("Иван Шишкин и Константин Савицкий «Утро в сосновом лесу» ", R.drawable.utro, 1),
                     MatchPair("Давид Самойлов «Грачи прилетели»", R.drawable.grachi, 2),
                     MatchPair("Теодор Кёрнер «Перед «Мадонной» Рафаэля»", R.drawable.front_madona, 3)
                 )
@@ -108,19 +108,19 @@ object QuestionRepository {
             ),
             Question(
                 text = "Картина «Шествие на Голгофу»",
-                options = listOf("Эрколе де Роберти", "Фра Беато Анджелико", "Рембрандт", "Марк Шагал"),
+                options = listOf("Фра Беато Анджелико", "Эрколе де Роберти", "Рембрандт", "Марк Шагал"),
                 correctAnswer = "Эрколе де Роберти",
                 imageResId = R.drawable.shestvie_na_golhofu
             ),
             Question(
                 text = "Картина «Две лошади возле ворот на лугу»",
-                options = listOf("Паулюс Поттер", "Тинторетто", "Хосе де Рибейра", "Герхард Кюгельген"),
+                options = listOf("Герхард Кюгельген", "Тинторетто", "Хосе де Рибейра", "Паулюс Поттер"),
                 correctAnswer = "Паулюс Поттер",
                 imageResId = R.drawable.dve_loshadi
             ),
             Question(
                 text = "Картина «Прометей»",
-                options = listOf("Хосе де Рибейра", "Джорджоне", "Иероним Босх", "Альберт Кёйп"),
+                options = listOf("Иероним Босх", "Джорджоне", "Хосе де Рибейра", "Альберт Кёйп"),
                 correctAnswer = "Хосе де Рибейра",
                 imageResId = R.drawable.prometey
             ),
@@ -132,8 +132,8 @@ object QuestionRepository {
             ),
             Question(
                 text = "Картина «Портрет живописцу»",
-                options = listOf("Эль Трено", "Жан-Батист Камиль Коро", "Рафаэль", "Хосе де Рибейра"),
-                correctAnswer = "Эль Трено",
+                options = listOf("Хосе де Рибейра", "Жан-Батист Камиль Коро", "Рафаэль", "Эль Греко"),
+                correctAnswer = "Эль Греко",
                 imageResId = R.drawable.portret_zhivopistsu
             ),
             Question(
@@ -144,7 +144,7 @@ object QuestionRepository {
             ),
             Question(
                 text = "Картина «Любовь на итальянской сцене»",
-                options = listOf("Антуан Ватто", "Джорджоне", "Сандро Боттичелли", "Фра Анджелико"),
+                options = listOf("Джорджоне", "Антуан Ватто", "Сандро Боттичелли", "Фра Анджелико"),
                 correctAnswer = "Антуан Ватто",
                 imageResId = R.drawable.lyubov_na_italyanskoy_scene
             ),
@@ -156,7 +156,7 @@ object QuestionRepository {
             ),
             Question(
                 text = "Картина «Мокрый луг»",
-                options = listOf("Фёдор Васильев", "Иван Айвазовский", "Илья Репин", "Исаак Левитан"),
+                options = listOf("Илья Репин", "Иван Айвазовский", "Фёдор Васильев", "Исаак Левитан"),
                 correctAnswer = "Фёдор Васильев",
                 imageResId = R.drawable.mokryy_lug
             )
